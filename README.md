@@ -5,7 +5,7 @@ MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/mo
 
 **Contact:** - [Twitter](https://twitter.com/moldach) -
 [GitHub](https://github.com/moldach) - [Personal
-Website](https://moldach.github.io/)
+Website](https://matthewoldach.com/)
 
 ## Star History
 
